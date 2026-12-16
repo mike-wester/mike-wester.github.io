@@ -572,6 +572,9 @@ footer {
 }
 
 .project {
+  height: 350px;
+  width: 500px;
+  align-content: center;
   padding: 25px;
   position: relative;
   max-width: 900px;
